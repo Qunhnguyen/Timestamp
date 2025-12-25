@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: time-converter-service
+
+timeconverter:
+  cors:
+    allowed-origins: http://localhost:3000
